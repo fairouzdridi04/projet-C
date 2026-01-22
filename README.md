@@ -124,8 +124,11 @@ gcc -o reservation reservation.c
 ## 👤 Author
 
 **Fairouz Dridi**
+
 **Khouloud Boudhiba**
+
 **Ranim Grassi**
+
 Computer Science / Engineering Students
 
 
