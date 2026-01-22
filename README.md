@@ -62,7 +62,7 @@ A **C-based reservation management system** for rooms (`salles`). This program a
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/fairouzxdridi04/Projet-C.git
+git clone https://github.com/fairouzdridi04/Projet-C.git
 ```
 
 2. Compile the program:
