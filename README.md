@@ -130,12 +130,3 @@ gcc -o reservation reservation.c
 **Ranim Grassi**
 
 Computer Science / Engineering Students
-
-
-
-
----
-
-If you want, I can also make a **shorter, GitHub “About” version** for the repo that’s just a few lines and looks really professional.
-
-Do you want me to do that?
